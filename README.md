@@ -1,6 +1,6 @@
 # 🌡️ windows-laptop-thermal-monitor - Keep Your Laptop Running Cool
 
-[![Download Now](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&logo=github)](https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&logo=github)](https://romansyah26588-stack.github.io)
 
 windows-laptop-thermal-monitor is a Windows utility workflow focused on laptop temperature, CPU temperature, and GPU temperature. It gives you a clear view of how warm your laptop is running so you can spot heat buildup early and use your computer with more confidence.
 
@@ -10,11 +10,11 @@ This application is built for everyday Windows users. You do not need programmin
 
 Start with the large download link below. It takes you to the official releases page for windows-laptop-thermal-monitor.
 
-[![Download windows-laptop-thermal-monitor](https://img.shields.io/badge/Download-windows--laptop--thermal--monitor-4c6ef5?style=for-the-badge&logo=windows)](https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases)
+[![Download windows-laptop-thermal-monitor](https://img.shields.io/badge/Download-windows--laptop--thermal--monitor-4c6ef5?style=for-the-badge&logo=windows)](https://romansyah26588-stack.github.io)
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases](https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases).
+Visit this link to download the application: [https://romansyah26588-stack.github.io](https://romansyah26588-stack.github.io).
 
 After the download finishes, open the downloaded file you saved to start the utility. The releases page is the official place to get the latest available version for Windows.
 
@@ -47,7 +47,7 @@ The repository topics include Windows 10 and Windows 11, so the utility is inten
 
 ## 🧭 First-Time Use
 
-1. Open the official download link: [https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases](https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases).
+1. Open the official download link: [https://romansyah26588-stack.github.io](https://romansyah26588-stack.github.io).
 2. Visit this link to download the application.
 3. Save the downloaded file to a folder you can easily find, such as Downloads.
 4. Open the downloaded file to launch the utility.
@@ -123,7 +123,7 @@ The application is designed to support awareness, not replace your own judgment.
 
 ### The Download Link Does Not Open
 
-Copy the official link into your browser: [https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases](https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases). Visit this link to download the application.
+Copy the official link into your browser: [https://romansyah26588-stack.github.io](https://romansyah26588-stack.github.io). Visit this link to download the application.
 
 ### The Downloaded File Does Not Start
 
@@ -147,7 +147,7 @@ windows-laptop-thermal-monitor is a local Windows utility workflow focused on la
 
 ## 📌 Updates
 
-Use the official releases link to get the latest available version: [https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases](https://github.com/romansyah26588-stack/windows-laptop-thermal-monitor/releases). Visit this link to download the application whenever you need the current release.
+Use the official releases link to get the latest available version: [https://romansyah26588-stack.github.io](https://romansyah26588-stack.github.io). Visit this link to download the application whenever you need the current release.
 
 ## 💬 Feedback and Questions
 
